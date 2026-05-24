@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.idea/
+.tmp/
+postgres_data/
+carup-app/.dart_tool/
+carup-app/build/
+carup-app/.packages
+carup-app/.flutter-plugins
+carup-app/.flutter-plugins-dependencies

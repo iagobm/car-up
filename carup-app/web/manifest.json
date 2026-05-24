@@ -1,0 +1,9 @@
+{
+  "name": "CarUp",
+  "short_name": "CarUp",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f7f2e8",
+  "theme_color": "#0f172a",
+  "description": "Marketplace de aluguel de carros para motoristas de aplicativo."
+}

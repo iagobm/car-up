@@ -1,0 +1,3 @@
+namespace Carup.Shared.Contracts;
+
+public sealed record ApiErrorResponse(string Message, IReadOnlyList<string>? Errors = null);
